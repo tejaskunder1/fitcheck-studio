@@ -55,6 +55,11 @@ Only reopen this milestone for a reproducible failure or a clearly stated user r
 | 2026-12-29 | Personalised + Public | Formal-mode regression: casual T-shirt/jeans foundations rejected; shirt/chinos with blazer + loafers accepted; one-piece and layer roles retained | Pass |
 | 2026-12-29 | Personalised + Public | Service-worker cache refreshed after formal rule change | v5 |
 
+
+| 2026-12-29 | Personalised + Public | Wear-count regression: first wear increments count; second wear marks washable clothing as needing wash; history entry added each time | Pass |
+| 2026-12-29 | Personalised + Public | PWA manifest JSON, standalone display, service-worker offline fallback and network-first navigation checks | Pass |
+| 2026-12-29 | Personalised + Public | Edit-form source review: existing item ID, photos, wear count, favourite and creation date retained unless intentionally changed | Pass — source review |
+
 ## Current next actions
 1. Build a fixed recommendation regression set from representative wardrobe combinations; use a copy of the user's backup only as a local test fixture.
 2. Review laundry/status transitions and backup import/export without changing the storage schema.
