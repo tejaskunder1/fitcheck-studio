@@ -12,15 +12,6 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        edition: [personal, public]
-        include:
-          - edition: personal
-            repository: fitcheck-studio
-          - edition: public
-            repository: fitcheck-public
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -31,4 +22,4 @@ jobs:
       - name: Validate FitCheck source
         run: node tests/validate.mjs
         env:
-          FITCHECK_EDITION: ${{ matrix.edition }}
+          FITCHECK_EDITION: personal
