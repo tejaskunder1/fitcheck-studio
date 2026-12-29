@@ -187,5 +187,5 @@ $('importFile').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let 
 $('resetBtn').onclick=()=>{if(confirm('Clear all wardrobe pieces, photos and history from this browser? Export a backup first if needed.')){db={items:[],history:[]};save();render();suggest();toast('Wardrobe cleared')}};
 load();render();suggest();
 </script>
-<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(console.error));}</script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sv.js").catch(console.error));}</script>
 </body></html>
