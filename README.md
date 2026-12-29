@@ -33,4 +33,14 @@ Use **Laundry & Care → Export backup** to download a JSON file. Use **Import b
 - `sv.js` — service worker and versioned app-shell cache
 - `icon.svg` — personalised app icon
 
+## Optional source validation
+
+If Node.js is installed, run the dependency-free checks from the repository root:
+
+```bash
+FITCHECK_EDITION=personal node tests/validate.mjs
+```
+
+This checks JavaScript syntax, PWA metadata, service-worker versioning, the existing storage key and basic accessibility safeguards. It does not replace real browser/device testing.
+
 The app is actively developed; source-level checks do not replace testing on the target browser/device.
