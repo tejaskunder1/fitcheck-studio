@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "fitcheck-studio-v12";
+const CACHE_NAME = "fitcheck-studio-v13";
 
 const APP_FILES = [
   "./",
