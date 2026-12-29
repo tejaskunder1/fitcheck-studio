@@ -1,0 +1,51 @@
+# FitCheck Studio — Development Roadmap
+
+This roadmap is the source of truth for development progress. The same functional roadmap applies to both editions, while branding and deployment settings remain separate.
+
+## Project guardrails
+- Keep the project free to use: no paid APIs, subscriptions, usage-based services, or surprise billing.
+- Preserve the existing `fitcheck_studio_v2` localStorage key and current data shape (`items`, `history`).
+- Never discard wardrobe items, photos, IDs, favourites, wear counts, or history during feature work.
+- Keep the personalised and public repositories separate. Personal branding belongs only in the personalised edition.
+- Make small, reversible changes. Fetch the current file SHA immediately before each update.
+- Validate every inline JavaScript block with a syntax check before committing.
+- Bump the service-worker cache version when deployed app assets change.
+- Report source checks, automated logic tests, and real browser/device tests separately.
+
+## Milestones
+
+| Milestone | Scope | Acceptance criteria | Status |
+|---|---|---|---|
+| 1. Core wardrobe and fashion engine | Clothing categories, garment roles, outfit structure, filters, one-piece support | Expanded categories map to correct roles; layers are not standalone base tops; one-piece outfits can be suggested and logged; existing storage format remains intact | Complete — source checks passed |
+| 2. Recommendation quality | Colour, pattern, silhouette, occasion, layering and repeat handling | A fixed representative test set passes; no structurally invalid outfits; scoring has clear stopping criteria; no changes made solely for subjective micro-tuning | In progress |
+| 3. Wardrobe and laundry management | Status transitions, wear counts, laundry, editing, search, favourites and history | State transitions are consistent; counts agree with item states; editing preserves IDs/photos; history and favourites survive reloads | Pending |
+| 4. User experience | Five tabs, add/edit flow, empty/error states, mobile layout, edition branding | Main workflows are understandable; no clipped/overlapping critical controls at phone width; personal and public branding are correct | Pending |
+| 5. PWA and data reliability | Installation, service worker, offline shell, backup export/import, persistence | App shell loads after installation; updates activate correctly; export/import round-trip preserves data; storage survives reload/reopen | Pending |
+| 6. Final validation and release | Regression suite, real-device validation, deployment verification | Critical workflows pass on both editions; no data loss; production links and deployed versions are verified; release notes prepared | Pending |
+
+## Recommendation-engine stopping rule
+Do not continue tuning recommendations once the fixed test set passes:
+1. Base top + bottom combinations are structurally valid.
+2. One-piece garments work without requiring a bottom.
+3. Jackets, blazers and other outer layers are optional layers, never the only base garment.
+4. Formal outfits reject clearly casual combinations and support appropriate formal layers/footwear.
+5. Pattern and colour scoring avoids obvious clashes without forcing every outfit into neutral colours.
+6. Unavailable/dirty items are not suggested as clean wearable pieces.
+7. Repeated suggestions are reduced where enough alternatives exist.
+
+Only reopen this milestone for a reproducible failure or a clearly stated user requirement.
+
+## Test and release log
+
+| Date | Edition | Check | Result |
+|---|---|---|---|
+| 2026-12-29 | Personalised + Public | Inline JavaScript syntax (2 blocks per edition) | Pass |
+| 2026-12-29 | Personalised + Public | Existing storage key and five main tabs | Pass |
+| 2026-12-29 | Personalised + Public | Expanded clothing categories present | Pass |
+| 2026-12-29 | Personalised + Public | Service-worker cache version | v4 |
+| 2026-12-29 | Personalised + Public | Real browser/device workflow test | Not yet performed |
+
+## Current next actions
+1. Build a fixed recommendation regression set from representative wardrobe combinations; use a copy of the user's backup only as a local test fixture.
+2. Review laundry/status transitions and backup import/export without changing the storage schema.
+3. Complete the remaining milestones in order and record each validation result here.
