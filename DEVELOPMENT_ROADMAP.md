@@ -51,6 +51,10 @@ Only reopen this milestone for a reproducible failure or a clearly stated user r
 | 2026-12-29 | Personalised + Public | PWA source checks: viewport metadata, responsive media queries, service-worker registration, export/import handlers | Pass |
 | 2026-12-29 | Personalised + Public | Branding separation: Tejas signature present only in personalised edition | Pass |
 
+
+| 2026-12-29 | Personalised + Public | Formal-mode regression: casual T-shirt/jeans foundations rejected; shirt/chinos with blazer + loafers accepted; one-piece and layer roles retained | Pass |
+| 2026-12-29 | Personalised + Public | Service-worker cache refreshed after formal rule change | v5 |
+
 ## Current next actions
 1. Build a fixed recommendation regression set from representative wardrobe combinations; use a copy of the user's backup only as a local test fixture.
 2. Review laundry/status transitions and backup import/export without changing the storage schema.
