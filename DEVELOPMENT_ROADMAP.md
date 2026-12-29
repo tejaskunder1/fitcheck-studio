@@ -66,6 +66,10 @@ Only reopen this milestone for a reproducible failure or a clearly stated user r
 
 | 2026-12-29 | Personalised + Public | Cross-edition laundry parity: second wear moves washable garments/layers to laundry; footwear/accessories keep wear counts without being auto-marked dirty | Pass |
 
+
+| 2026-12-29 | Personalised + Public | Backup import: valid archive accepted; duplicate item IDs rejected without overwriting current data; uploaded archive structure validated (27 items, 5 history entries) | Pass |
+| 2026-12-29 | Personalised + Public | Inline JavaScript syntax after import guard changes | Pass (2 blocks per edition) |
+
 ## Current next actions
 1. Build a fixed recommendation regression set from representative wardrobe combinations; use a copy of the user's backup only as a local test fixture.
 2. Review laundry/status transitions and backup import/export without changing the storage schema.
