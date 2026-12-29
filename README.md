@@ -18,7 +18,7 @@ Open `index.html` in a browser, or serve this folder from a local HTTP server. P
 ## Privacy and cost
 
 - The app uses browser-local storage (`localStorage`) for wardrobe data.
-- Photos are resized in the browser before being saved.
+- Photos are resized and compressed in the browser when the image can be decoded; unsupported image files may be kept in their original data format.
 - There is no account, cloud sync, paid API, subscription, or usage-based service in this version.
 - Clearing browser/site data can erase the saved wardrobe. Export a backup before changing devices or clearing storage.
 
