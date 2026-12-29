@@ -104,6 +104,9 @@ Only reopen this milestone for a reproducible failure or a clearly stated user r
 
 | 2026-12-29 | Personalised + Public | Added README with setup, local-data privacy, free-service scope, PWA requirements and backup instructions | Pass |
 
+
+| 2026-12-29 | Personalised + Public | Added dependency-free Node validation script for app scripts, PWA metadata, service worker, storage key and accessibility checks | Added; local execution still pending |
+
 ## Current next actions
 1. Review mobile navigation, form accessibility, modal behaviour and empty/error states in both editions.
 2. Verify PWA installation, service-worker updates, offline shell and backup persistence.
