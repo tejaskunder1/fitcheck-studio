@@ -19,7 +19,7 @@ This roadmap is the source of truth for development progress. The same functiona
 | 1. Core wardrobe and fashion engine | Clothing categories, garment roles, outfit structure, filters, one-piece support | Expanded categories map to correct roles; layers are not standalone base tops; one-piece outfits can be suggested and logged; existing storage format remains intact | Complete — source checks passed |
 | 2. Recommendation quality | Colour, pattern, silhouette, occasion, layering and repeat handling | Fixed representative regression checks pass; structurally invalid formal combinations are excluded; scoring has a defined stopping rule | Complete — reopen only for reproducible failures |
 | 3. Wardrobe and laundry management | Status transitions, wear counts, laundry, editing, search, favourites and history | Laundry and wear-count logic, search/filter coverage, stable history actions, import validation and edit preservation pass source-level checks | Complete — browser/device verification remains in Milestone 6 |
-| 4. User experience | Five tabs, add/edit flow, empty/error states, mobile layout, edition branding | Review navigation, form validation, accessibility and responsive CSS; verify both editions separately | In progress |
+| 4. User experience | Five tabs, add/edit flow, empty/error states, mobile layout, edition branding | Continue navigation, form validation, accessibility and responsive CSS review; verify both editions separately | In progress |
 | 5. PWA and data reliability | Installation, service worker, offline shell, backup export/import, persistence | App shell loads after installation; updates activate correctly; export/import round-trip preserves data; storage survives reload/reopen | Pending |
 | 6. Final validation and release | Regression suite, real-device validation, deployment verification | Critical workflows pass on both editions; no data loss; production links and deployed versions are verified; release notes prepared | Pending |
 
@@ -82,6 +82,10 @@ Only reopen this milestone for a reproducible failure or a clearly stated user r
 | 2026-12-29 | Personalised + Public | Stable history keys tested with duplicate legacy timestamps: only selected entry toggles favourite or deletes | Pass |
 | 2026-12-29 | Personalised + Public | Wardrobe search by notes and currently-in-laundry filter tested against representative data | Pass |
 | 2026-12-29 | Personalised + Public | JavaScript syntax after history and filter improvements | Pass |
+
+
+| 2026-12-29 | Personalised + Public | Clothing editor keyboard support: initial focus, Escape to close, listener cleanup and return focus | Pass (logic-level) |
+| 2026-12-29 | Personalised + Public | Edit preservation: favourite, wear count, photos, creation date and additional existing fields retained | Pass (logic-level) |
 
 ## Current next actions
 1. Review mobile navigation, form accessibility, modal behaviour and empty/error states in both editions.
