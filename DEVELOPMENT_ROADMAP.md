@@ -19,9 +19,9 @@ This roadmap is the source of truth for development progress. The same functiona
 | 1. Core wardrobe and fashion engine | Clothing categories, garment roles, outfit structure, filters, one-piece support | Expanded categories map to correct roles; layers are not standalone base tops; one-piece outfits can be suggested and logged; existing storage format remains intact | Complete — source checks passed |
 | 2. Recommendation quality | Colour, pattern, silhouette, occasion, layering and repeat handling | Fixed representative regression checks pass; structurally invalid formal combinations are excluded; scoring has a defined stopping rule | Complete — reopen only for reproducible failures |
 | 3. Wardrobe and laundry management | Status transitions, wear counts, laundry, editing, search, favourites and history | Laundry and wear-count logic, search/filter coverage, stable history actions, import validation and edit preservation pass source-level checks | Complete — browser/device verification remains in Milestone 6 |
-| 4. User experience | Five tabs, add/edit flow, empty/error states, mobile layout, edition branding | Continue navigation, form validation, accessibility and responsive CSS review; verify both editions separately | In progress |
-| 5. PWA and data reliability | Installation, service worker, offline shell, backup export/import, persistence | Manifest, app-shell precache, cache versioning, backup validation and data round-trip logic pass source checks; live offline/update and reload persistence tests remain | In progress |
-| 6. Final validation and release | Regression suite, real-device validation, deployment verification | Critical workflows pass on both editions; no data loss; production links and deployed versions are verified; release notes prepared | Pending |
+| 4. User experience | Five tabs, add/edit flow, empty/error states, mobile layout, edition branding | Responsive breakpoints, five-tab navigation, modal keyboard support, visible focus, reduced motion and edition branding checked; user confirmed both editions' add/edit/delete smoke test | Complete — source checks + user smoke test |
+| 5. PWA and data reliability | Installation, service worker, offline shell, backup export/import, persistence | Manifest, app-shell precache, cache versioning and backup validation pass; user confirmed PWA/offline check; existing storage key and data shape preserved | Complete — source checks + user confirmation |
+| 6. Final validation and release | Regression suite, real-device validation, deployment verification | Automated source validation passes on both repositories; GitHub Pages builds/deployments succeed; user confirms add/edit/delete smoke test and offline check; release notes and setup docs added | Complete for current release scope |
 
 ## Recommendation-engine stopping rule
 Do not continue tuning recommendations once the fixed test set passes:
@@ -113,7 +113,11 @@ Only reopen this milestone for a reproducible failure or a clearly stated user r
 
 | 2026-12-29 | Personalised + Public | GitHub Pages build and deployment workflow for the latest committed source | Pass (deployment job success) |
 
+
+| 2026-12-29 | Personalised + Public | GitHub Actions Node.js source-validation workflow: edition-specific checks on pushes and pull requests | Pass (both repositories) |
+| 2026-12-29 | Personalised + Public | Latest source-validation workflows and GitHub Pages deployments | Pass (all jobs successful) |
+| 2026-12-29 | Personalised + Public | User-reported phone smoke test for both editions: load, add, edit, delete and offline/PWA check | Pass (user confirmed) |
+
 ## Current next actions
-1. Review mobile navigation, form accessibility, modal behaviour and empty/error states in both editions.
-2. Verify PWA installation, service-worker updates, offline shell and backup persistence.
-3. Perform a final browser/device regression pass before release.
+- Current release milestones are complete. Continue only for reproducible bugs, user-requested features or compatibility updates.
+- Keep the two editions' application logic in sync while preserving their separate branding.
