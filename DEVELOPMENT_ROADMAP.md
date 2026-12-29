@@ -78,7 +78,12 @@ Only reopen this milestone for a reproducible failure or a clearly stated user r
 | 2026-12-29 | Personalised + Public | Wardrobe search now includes notes; filter includes items currently in laundry | Pass |
 | 2026-12-29 | Personalised + Public | Inline JavaScript syntax after history and wardrobe updates | Pass (2 blocks per edition) |
 
+
+| 2026-12-29 | Personalised + Public | Stable history keys tested with duplicate legacy timestamps: only selected entry toggles favourite or deletes | Pass |
+| 2026-12-29 | Personalised + Public | Wardrobe search by notes and currently-in-laundry filter tested against representative data | Pass |
+| 2026-12-29 | Personalised + Public | JavaScript syntax after history and filter improvements | Pass |
+
 ## Current next actions
-1. Build a fixed recommendation regression set from representative wardrobe combinations; use a copy of the user's backup only as a local test fixture.
-2. Review laundry/status transitions and backup import/export without changing the storage schema.
-3. Complete the remaining milestones in order and record each validation result here.
+1. Review mobile navigation, form accessibility, modal behaviour and empty/error states in both editions.
+2. Verify PWA installation, service-worker updates, offline shell and backup persistence.
+3. Perform a final browser/device regression pass before release.
