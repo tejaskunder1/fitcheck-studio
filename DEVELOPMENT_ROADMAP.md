@@ -45,6 +45,12 @@ Only reopen this milestone for a reproducible failure or a clearly stated user r
 | 2026-12-29 | Personalised + Public | Service-worker cache version | v4 |
 | 2026-12-29 | Personalised + Public | Real browser/device workflow test | Not yet performed |
 
+
+| 2026-12-29 | Personalised + Public | Synthetic recommendation regression: jacket role, one-piece role, one-piece base, formal shirt/chinos with blazer + loafers, no sneakers in formal output | Pass |
+| 2026-12-29 | Personalised + Public | Uploaded backup fixture: 27 items, 5 history entries; unique IDs, photo data-URI validity and JSON round-trip | Pass |
+| 2026-12-29 | Personalised + Public | PWA source checks: viewport metadata, responsive media queries, service-worker registration, export/import handlers | Pass |
+| 2026-12-29 | Personalised + Public | Branding separation: Tejas signature present only in personalised edition | Pass |
+
 ## Current next actions
 1. Build a fixed recommendation regression set from representative wardrobe combinations; use a copy of the user's backup only as a local test fixture.
 2. Review laundry/status transitions and backup import/export without changing the storage schema.
