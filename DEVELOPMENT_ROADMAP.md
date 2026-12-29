@@ -110,6 +110,9 @@ Only reopen this milestone for a reproducible failure or a clearly stated user r
 
 | 2026-12-29 | Personalised + Public | Backup-rendering safety: allow-listed image data URLs, escaped dynamic action arguments, and escaped imported text/attributes | Pass (adversarial source-level checks) |
 
+
+| 2026-12-29 | Personalised + Public | GitHub Pages build and deployment workflow for the latest committed source | Pass (deployment job success) |
+
 ## Current next actions
 1. Review mobile navigation, form accessibility, modal behaviour and empty/error states in both editions.
 2. Verify PWA installation, service-worker updates, offline shell and backup persistence.
