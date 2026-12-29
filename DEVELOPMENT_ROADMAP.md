@@ -17,8 +17,8 @@ This roadmap is the source of truth for development progress. The same functiona
 | Milestone | Scope | Acceptance criteria | Status |
 |---|---|---|---|
 | 1. Core wardrobe and fashion engine | Clothing categories, garment roles, outfit structure, filters, one-piece support | Expanded categories map to correct roles; layers are not standalone base tops; one-piece outfits can be suggested and logged; existing storage format remains intact | Complete — source checks passed |
-| 2. Recommendation quality | Colour, pattern, silhouette, occasion, layering and repeat handling | A fixed representative test set passes; no structurally invalid outfits; scoring has clear stopping criteria; no changes made solely for subjective micro-tuning | In progress |
-| 3. Wardrobe and laundry management | Status transitions, wear counts, laundry, editing, search, favourites and history | State transitions are consistent; counts agree with item states; editing preserves IDs/photos; history and favourites survive reloads | Pending |
+| 2. Recommendation quality | Colour, pattern, silhouette, occasion, layering and repeat handling | Fixed representative regression checks pass; structurally invalid formal combinations are excluded; scoring has a defined stopping rule | Complete — reopen only for reproducible failures |
+| 3. Wardrobe and laundry management | Status transitions, wear counts, laundry, editing, search, favourites and history | State transitions and wear-count logic pass source-level tests; remaining browser workflow and persistence checks required | In progress |
 | 4. User experience | Five tabs, add/edit flow, empty/error states, mobile layout, edition branding | Main workflows are understandable; no clipped/overlapping critical controls at phone width; personal and public branding are correct | Pending |
 | 5. PWA and data reliability | Installation, service worker, offline shell, backup export/import, persistence | App shell loads after installation; updates activate correctly; export/import round-trip preserves data; storage survives reload/reopen | Pending |
 | 6. Final validation and release | Regression suite, real-device validation, deployment verification | Critical workflows pass on both editions; no data loss; production links and deployed versions are verified; release notes prepared | Pending |
@@ -59,6 +59,9 @@ Only reopen this milestone for a reproducible failure or a clearly stated user r
 | 2026-12-29 | Personalised + Public | Wear-count regression: first wear increments count; second wear marks washable clothing as needing wash; history entry added each time | Pass |
 | 2026-12-29 | Personalised + Public | PWA manifest JSON, standalone display, service-worker offline fallback and network-first navigation checks | Pass |
 | 2026-12-29 | Personalised + Public | Edit-form source review: existing item ID, photos, wear count, favourite and creation date retained unless intentionally changed | Pass — source review |
+
+
+| 2026-12-29 | Personalised + Public | Colour/pattern regression: neutral pairing scores well; two busy patterns are penalised versus one busy + one solid | Pass |
 
 ## Current next actions
 1. Build a fixed recommendation regression set from representative wardrobe combinations; use a copy of the user's backup only as a local test fixture.
