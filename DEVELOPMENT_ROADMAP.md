@@ -98,6 +98,9 @@ Only reopen this milestone for a reproducible failure or a clearly stated user r
 
 | 2026-12-29 | Personalised + Public | Modal focus trap: forward Tab and reverse Shift+Tab stay within dialog; Escape closes | Pass (logic-level) |
 
+
+| 2026-12-29 | Personalised + Public | Compared inline application scripts across editions; both now match exactly, with branding differences isolated to markup/CSS | Pass |
+
 ## Current next actions
 1. Review mobile navigation, form accessibility, modal behaviour and empty/error states in both editions.
 2. Verify PWA installation, service-worker updates, offline shell and backup persistence.
