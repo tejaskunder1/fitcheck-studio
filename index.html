@@ -46,6 +46,10 @@ body{background:radial-gradient(ellipse at 50% -15%,#28134d 0,transparent 45%),#
 .modal .tag{color:#51496a!important;background:#eee9fa!important}
 .modal .close{background:#eee9f8!important;color:#30264c!important}
 
+
+/* Keyboard visibility and reduced-motion support */
+:where(button,a,input,select,textarea,[tabindex]):focus-visible{outline:3px solid #c18bff!important;outline-offset:3px!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 </style>
 </head>
 <body>
