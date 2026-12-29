@@ -92,6 +92,9 @@ Only reopen this milestone for a reproducible failure or a clearly stated user r
 | 2026-12-29 | Personalised + Public | Accessibility source validation: visible keyboard focus and reduced-motion preference support | Pass (source-level) |
 | 2026-12-29 | Personalised + Public | Branding separation: personal signature only in personal edition; public edition has no personal signature | Pass |
 
+
+| 2026-12-29 | Personalised + Public | Escape-key regression for both Add and Edit dialogs; verified listener cleanup and focus return | Pass (logic-level) |
+
 ## Current next actions
 1. Review mobile navigation, form accessibility, modal behaviour and empty/error states in both editions.
 2. Verify PWA installation, service-worker updates, offline shell and backup persistence.
